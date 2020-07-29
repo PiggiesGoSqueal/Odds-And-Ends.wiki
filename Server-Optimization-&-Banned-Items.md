@@ -16,7 +16,7 @@ By default the modpack comes with several optimization features. These range fro
 10. SpongeForge (Serverpack) - Allows adding Sponge plugins, optimization settings, and Sponge timing reports.
 11. Phosphor (Serverpack) 
 12. FPS Reducer (Modpack)
-**Please Note:** This may not be a full list of optimization mods. Any mod that falls under another category as well (such as Utility, Features, Required Mods, Addon mods, etc are not listed here.
+13. **Please Note:** This may not be a full list of optimization mods. Any mod that falls under another category as well (such as Utility, Features, Required Mods, Addon mods, etc are not listed here.
 
 ------------------------
 
