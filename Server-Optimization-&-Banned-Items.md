@@ -18,32 +18,33 @@ By default the modpack comes with several optimization features. These range fro
 12. FPS Reducer (Modpack)
 **Please Note:** This may not be a full list of optimization mods. Any mod that falls under another category as well (such as Utility, Features, Required Mods, Addon mods, etc are not listed here.
 
+------------------------
 
 **Please Note:**
 - If an item has "(CT)" it was disabled or modified using CraftTweaker. Else it was using the mod's own config files.
 - **Everything** is configurable.
 
 # Banned Items: (Fully Disabled &/or not obtainable in-game)
-**Spatial (Pylon, IO Port, Storage Cell 2/16/128 Cubed)** > AE2 - Lag
-Deep Dark Portal > ExtraUtilities2 - Major Lag
-Nodes & Pipes > ExtraUtilities2 - Lag
-Quantum Quarry > ExtraUtilities2 - Lag
-Redstone Clock > ExtraUtilities2 - Lag
-Mechanical Crafter > ExtraUtilities2 - Major Lag
-Resturbed Mob Spawner > ExtraUtilities2 - Lag (CT)
-Bag of Holding > ExtraUtilities2 - Bugs. (CT)
-Chunk Loader > ExtraUtilities2 - Use the Better Chunk Loaders SpongeForge plugin instead.
-Gorgon Head > Ice and Fire - Griefing & more.
-Powered Spawners > EnderIO - Lag (CT)
-Farming Station > EnderIO - Lag (CT)
-Potion of Crumbling > ExtraAlchemy - OP Quarry & Griefing
-Potion of Combustion > ExtraAlchemy - Griefing
-Potion of Dispel > ExtraAlchemy - Griefing player gear
-Potion of Hurry > ExtraAlchemy - Lag & Potential Tiquality Bypass
-Piston Block Breaker > Quark - Lag
-Piston Move Tile Entities > Quark - Lag
-Piston Push/Pull Items > Quark - Lag
-Ender Watcher > Quark - Is auto-disabled when Botania is added. Not sure why but I'll trust the mod dev's reasoning.
+- **Spatial (Pylon, IO Port, Storage Cell 2/16/128 Cubed)** > AE2 - Lag
+- Deep Dark Portal > ExtraUtilities2 - Major Lag
+- Nodes & Pipes > ExtraUtilities2 - Lag
+- Quantum Quarry > ExtraUtilities2 - Lag
+- Redstone Clock > ExtraUtilities2 - Lag
+- Mechanical Crafter > ExtraUtilities2 - Major Lag
+- Resturbed Mob Spawner > ExtraUtilities2 - Lag (CT)
+- Bag of Holding > ExtraUtilities2 - Bugs. (CT)
+- Chunk Loader > ExtraUtilities2 - Use the Better Chunk Loaders SpongeForge plugin instead.
+- Gorgon Head > Ice and Fire - Griefing & more.
+- Powered Spawners > EnderIO - Lag (CT)
+- Farming Station > EnderIO - Lag (CT)
+- Potion of Crumbling > ExtraAlchemy - OP Quarry & Griefing
+- Potion of Combustion > ExtraAlchemy - Griefing
+- Potion of Dispel > ExtraAlchemy - Griefing player gear
+- Potion of Hurry > ExtraAlchemy - Lag & Potential Tiquality Bypass
+- Piston Block Breaker > Quark - Lag
+- Piston Move Tile Entities > Quark - Lag
+- Piston Push/Pull Items > Quark - Lag
+- Ender Watcher > Quark - Is auto-disabled when Botania is added. Not sure why but I'll trust the mod dev's reasoning.
 
 
 # Additional Changes:
