@@ -1,6 +1,6 @@
 
 ![Features](https://i.imgur.com/jAoFHay.png)
-##Modpack Features:
+## Modpack Features:
 - ✅ More mobs and animals
 - ✅ More items and blocks to enjoy and build with
 - ✅ More dimensions to explore and bosses to fight
@@ -13,7 +13,7 @@
 - ✅ Genetic Manipulation
 View the mods list to learn more.
 
-##Behind The Scenes:
+## Behind The Scenes:
 - ✅ Server-friendly Modpack
 - ✅ Built to work alongside SpongeForge
 - ✅ Several optimization mods
