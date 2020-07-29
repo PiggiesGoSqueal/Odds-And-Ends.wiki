@@ -10,8 +10,8 @@ By default the modpack comes with several optimization features. These range fro
 6. VanillaFix (Both)
 7. ControlledBurn (Both)
 8. DynamicView (Serverpack)
- * More server lag = a lower server view-distance value (min is set to 5). The server.properties value is ignored.
- * Less server lag = a higher server view distance value (max is set to 10). 
+   * More server lag = a lower server view-distance value (min is set to 5). The server.properties value is ignored.
+   * Less server lag = a higher server view distance value (max is set to 10). 
 9. Tiquality (Serverpack) - This one is a bit unique. Check the mod page if you don't know it.
 10. SpongeForge (Serverpack) - Allows adding Sponge plugins, optimization settings, and Sponge timing reports.
 11. Phosphor (Serverpack) 
