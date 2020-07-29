@@ -1,8 +1,5 @@
 By default the modpack comes with several optimization features. These range from specific mods to disabling lag causing items. Furthermore, bear in mind there will be some items disabled for other reasons, as will be seen below.
 
-# Please Note: 
-- If an item has "(CT)" it was disabled or modified using CraftTweaker. Else it was using the mod's own config files.
-- **Everything** is configurable.
 
 # The Main Optimization Mods Included:
 1. FoamFix (Both Modpack & Serverpack)
@@ -22,19 +19,23 @@ By default the modpack comes with several optimization features. These range fro
 **Please Note:** This may not be a full list of optimization mods. Any mod that falls under another category as well (such as Utility, Features, Required Mods, Addon mods, etc are not listed here.
 
 
+**Please Note:**
+- If an item has "(CT)" it was disabled or modified using CraftTweaker. Else it was using the mod's own config files.
+- **Everything** is configurable.
+
 # Banned Items: (Fully Disabled &/or not obtainable in-game)
 **Spatial (Pylon, IO Port, Storage Cell 2/16/128 Cubed)** > AE2 - Lag
-Deep Dark Portal > ExtraUtilities2 - Major Lag (Needs Confirmation)
+Deep Dark Portal > ExtraUtilities2 - Major Lag
 Nodes & Pipes > ExtraUtilities2 - Lag
 Quantum Quarry > ExtraUtilities2 - Lag
 Redstone Clock > ExtraUtilities2 - Lag
-Mechanical Crafter > ExtraUtilities2 - Major Lag (Needs Confirmation)
-Resturbed Mob Spawner > ExtraUtilities2 - Lag (CT, Needs Confirmation)
-Bag of Holding > ExtraUtilities2 - Bugs. (CT, Needs Confirmation)
-Chunk Loader > ExtraUtilities2 - Use our Better Chunk Loaders.
-Gorgon Head > Ice and Fire - Griefing & more. (Only obtainable via temples right?)
-Powered Spawners > EnderIO - Lag (CT, Needs Confirmation)
-Farming Station > EnderIO - Lag (CT, Needs Confirmation)
+Mechanical Crafter > ExtraUtilities2 - Major Lag
+Resturbed Mob Spawner > ExtraUtilities2 - Lag (CT)
+Bag of Holding > ExtraUtilities2 - Bugs. (CT)
+Chunk Loader > ExtraUtilities2 - Use the Better Chunk Loaders SpongeForge plugin instead.
+Gorgon Head > Ice and Fire - Griefing & more.
+Powered Spawners > EnderIO - Lag (CT)
+Farming Station > EnderIO - Lag (CT)
 Potion of Crumbling > ExtraAlchemy - OP Quarry & Griefing
 Potion of Combustion > ExtraAlchemy - Griefing
 Potion of Dispel > ExtraAlchemy - Griefing player gear
@@ -46,4 +47,4 @@ Ender Watcher > Quark - Is auto-disabled when Botania is added. Not sure why but
 
 
 # Additional Changes:
-- Using the Controlled Burn mod, fire will now extinguish faster and have a slightly lower chance to spread to new blocks. Thus allowing fire damage to still occur but reducing the risk of forest fires and similar issues that may increase lag. The ControlledBurn mod allows you to fully configure fire to behave how YOU want if you want to change it.
+- Using the Controlled Burn mod, fire will now extinguish faster and have a slightly lower chance to spread to new blocks. Thus allowing fire damage to still occur but reducing the risk of forest fires and similar issues that may increase lag. The Controlled Burn mod allows you to fully configure fire to behave how YOU want if you want to change it.
