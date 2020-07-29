@@ -14,6 +14,7 @@ Modpack Features:
 View the mods list to learn more.
 
 Behind The Scenes:
+- ✅ Server-friendly Modpack
 - ✅ Built to work alongside SpongeForge
 - ✅ Several optimization mods
 - ✅ Tiquality mod to encourage fair tick usage on multiplayer servers
