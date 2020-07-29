@@ -10,3 +10,5 @@
 # As a Server Owner:
 1. If you're on Windows run the install.bat file. If you're on Linux run the install.sh file. These will install necessary server files.
 2. Then run the start.bat (for Windows) or start.sh (for Linux) to start the server.
+3. When you want to stop the server type "stop" in the console.
+4. If you intend to use a Minecraft host instead then you will need to transfer the files via FTP or SFTP software. If you do not know how to do this you may learn how on [this](https://discord.gg/RNFCP6F) Discord server. It provides many tutorials for new server owners.
