@@ -1,1 +1,1 @@
-**Please Note:** This page aims to provide the most notable/important changes, not an in-depth explanation of every single change.
+**Please Note:** This page aims to provide the most notable/important changes rather than an in-depth explanation of every single change.
