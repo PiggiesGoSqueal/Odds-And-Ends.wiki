@@ -11,7 +11,7 @@
 - ✅ New crops, trees, and food to love
 - ✅ Breeding of trees, bees, flowers and butterflies
 - ✅ Genetic Manipulation
-View the mods list to learn more.
+- View the mods list to learn more.
 
 ## Behind The Scenes:
 - ✅ Server-friendly Modpack
