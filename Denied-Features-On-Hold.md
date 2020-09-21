@@ -4,8 +4,6 @@ ALSO note that out of those that have already been disabled for similar reasons,
 
 Thus here is a list of potential "banned items" that are on hold because they need to be tested:
 
-	Crafty crate > Botania - TPS Lag 
-	Cryo-Stabilized Fluxduct > Thermal Dynamics - TPS Lag 
 	
 	Hungry Chest > Thaumcraft - Dupe bugs. 
     Black hole talisman > Botania - Dupe bugs.
